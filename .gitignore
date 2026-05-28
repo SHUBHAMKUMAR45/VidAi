@@ -1,0 +1,48 @@
+# ─── Environment & Secrets ───
+.env
+.env.*
+secrets.toml
+
+# ─── Python & Dependencies ───
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.eggs/
+.installed.cfg
+*.egg-info/
+*.egg
+spec
+
+# ─── Streamlit ───
+.streamlit/secrets.toml
+
+# ─── Media & Downloads (vid.ai outputs) ───
+downloades/*
+# Keep the downloades folder structure but ignore its contents
+!downloades/.gitkeep
+
+# ─── Vector DB / Chroma ───
+vector_db/
+*.sqlite3
+
+# ─── OS Specific ───
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ─── IDEs & Editors ───
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.qodo/
